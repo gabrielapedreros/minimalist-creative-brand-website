@@ -7,7 +7,7 @@
 - Git / GitHub
 
 ## Video Demo
-Link: https://youtu.be/k6m0R5nDb3Q
+Link: [https://youtu.be/k6m0R5nDb3Q](https://www.youtube.com/watch?v=ub_DwKQDHv8)
 
 ## 🗂️ Folder Structure Overview
 
