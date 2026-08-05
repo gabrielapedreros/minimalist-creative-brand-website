@@ -47,7 +47,7 @@ Link: [https://youtu.be/k6m0R5nDb3Q](https://www.youtube.com/watch?v=ub_DwKQDHv8
 # Purpose
 I built this website using React with JSX and Vite due to its fast development environment. The modularity in React allowed for each section to be separated into major components that I can easily manage and build upon. This made the development process efficient, where each page had a .jsx and .css file for implementing the style and structure. I used Git to manage version control. 
 
-## Interactive Details
+### Interactive Details
 
 Beyond the core layout, I focused on small touches that make the site feel alive and intentional:
 
