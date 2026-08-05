@@ -47,7 +47,14 @@ Link: [https://youtu.be/k6m0R5nDb3Q](https://www.youtube.com/watch?v=ub_DwKQDHv8
 # Purpose
 I built this website using React with JSX and Vite due to its fast development environment. The modularity in React allowed for each section to be separated into major components that I can easily manage and build upon. This made the development process efficient, where each page had a .jsx and .css file for implementing the style and structure. I used Git to manage version control. 
 
-Modular components
+## Interactive Details
+
+Beyond the core layout, I focused on small touches that make the site feel alive and intentional:
+
+A typing animation on the homepage that draws the eye to key brand words
+Hover effects throughout (nav links, category cards) that give subtle visual feedback so the experience feels responsive and polished
+An interactive filter system letting visitors explore product categories without leaving the page
+Loading states between interactions, so the site never feels like it's just "doing nothing" while content updates
 
 The goal was to create a sleek, intentional, and magnetic website. I designed the website layout with extreme thoughtfulness and a vision, while prioritizing functionality, visual appeal, clear implementation, security, and reliability. This project is just one example of how I approach my work: showcasing the uniqueness each brand has while attracting the right audience. 
 
