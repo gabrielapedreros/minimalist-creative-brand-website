@@ -49,13 +49,13 @@ I built this website using React with JSX and Vite due to its fast development e
 
 Modular components
 
-The goal was to create a sleek, intentional, and magnetic website. I designed the website layouts with extreme thoughtfulness and a vision, while prioritizing functionality, visual appeal, clear implementation, security, and reliability. This project is just one example of how I approach my work: showcasing the uniqueness each brand has while attracting the right audience. 
+The goal was to create a sleek, intentional, and magnetic website. I designed the website layout with extreme thoughtfulness and a vision, while prioritizing functionality, visual appeal, clear implementation, security, and reliability. This project is just one example of how I approach my work: showcasing the uniqueness each brand has while attracting the right audience. 
 
 This project bridges front-end development with my creative personal interest. The website is of a creative brand concept ahead of its time. Ela & Ela are two women with a versatile resume that do not need cookie-cutter marketing to find success in their skills, just the right website. 
 
 ## Status
-Completed: Home and Discover Ela&Ela (placeholder images for now)
-In progress: Meet The Women of Ela&Ela
+Completed: Home and Discover Ela&Ela Page (placeholder images for now)
+Incomplete: Meet The Women of Ela&Ela
 Not published (local-only)
 
 ## Why It’s Here
